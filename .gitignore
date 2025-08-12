@@ -4,3 +4,4 @@ build
 /src/CrpgEngineCore.egg-info
 /src/__pychache__
 data
+*.egg-info

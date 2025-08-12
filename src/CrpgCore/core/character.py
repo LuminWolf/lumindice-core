@@ -1,3 +1,5 @@
+import toml
+
 def calc_modifer(abilitiy: int) -> int:
     modifier: int = (abilitiy - 10) // 2
     return modifier
@@ -13,7 +15,5 @@ def calc_spell_dc(ability_modifier: int, proficiency: int) -> int:
     return 8 + ability_modifier + proficiency
 
 
-
-if __name__ == '__main__':
-    print(calc_modifer(30))
-    
+def load_character(filename) -> dict:
+    toml_dict = toml.load(filename)

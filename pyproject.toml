@@ -1,5 +1,5 @@
 [project]
-name = "CrpgEngineCore"
+name = "crpgcore"
 version = "0.1.0"
 description = "核心组件"
 authors = [
