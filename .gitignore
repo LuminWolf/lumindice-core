@@ -11,12 +11,9 @@ __pycache__
 .vscode
 .venv
 
-
-
-build
-/src/CrpgEngineCore.egg-info
-
-
-
-data
+# 构建文件
 *.egg-info
+build
+
+# 数据文件
+data
