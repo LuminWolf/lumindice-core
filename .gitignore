@@ -1,7 +1,22 @@
-.venv
+# 编译生成的文件
+__pycache__
+*.pyc
+*.pyd
+*.so
+*.dll
+*.exe
+
+# 开发工具和环境文件
 .idea
+.vscode
+.venv
+
+
+
 build
 /src/CrpgEngineCore.egg-info
-/src/__pychache__
+
+
+
 data
 *.egg-info

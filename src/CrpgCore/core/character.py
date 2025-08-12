@@ -17,3 +17,4 @@ def calc_spell_dc(ability_modifier: int, proficiency: int) -> int:
 
 def load_character(filename) -> dict:
     toml_dict = toml.load(filename)
+    
