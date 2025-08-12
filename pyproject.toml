@@ -6,10 +6,15 @@ authors = [
     {name = "LuminWolf", email = "2241381566@qq.com"}
 ]
 dependencies = [
-    "toml",
+    "toml"
 ]
-
 
 [build-system]
 requires = ["setuptools", "wheel"]
 build-backend = "setuptools.build_meta"
+
+[index]
+url = "https://mirrors.cloud.tencent.com/pypi/simple/"
+default = true
+
+

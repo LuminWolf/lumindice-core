@@ -1,7 +1,6 @@
-import random
 import json
 import os
-
+from .dice import roll
 
 advantage = 1
 disadvantage = 2
@@ -40,12 +39,12 @@ def save_json(obj_dict, filepath, filename):
         print("保存成功")
 
 
-def dnd():
+def dnd() -> list[int]:
     """
     生成一组属性, 力量Str、敏捷Dex、体质Con、智力Int、感知Wis、魅力Cha
     :return: list of int
     """
-    attr_list = []
+    attr_list: list[int] = []
     for i in range(6):
         list1 = []
         for j in range(4):
@@ -67,4 +66,7 @@ def lb2kg(lb):
     return lb * 0.45359237
 
 
-
+__all__ = [
+    "ft2m",
+    "lb2kg",
+]

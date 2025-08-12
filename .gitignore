@@ -1,5 +1,6 @@
-/.idea
-/build
+.venv
+.idea
+build
 /src/CrpgEngineCore.egg-info
 /src/__pychache__
-/data
+data

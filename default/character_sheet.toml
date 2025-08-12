@@ -1,0 +1,28 @@
+[basic]
+name = "Astral"
+race = "Human"
+background = "Entertainer"
+alignment = "Neutral Good"
+class = "Bard"
+lv = 1
+xp = 0
+hp = 10
+ac = 13
+dc = 13
+proficiency = 2
+
+[ability]
+Strength = 9
+Dexterity = 14
+Constitution = 12
+Intelligent = 10
+Wisdom = 10
+Charisma = 10
+
+[equipment]
+weapon = "刺剑"
+armor = "轻甲"
+
+[inventory]
+
+

@@ -23,26 +23,21 @@ def roll(number, sides):
         score += random.randint(1, sides)
     return score
 
-def d20(advantage=0):
+
+def d20(advantage: int=0) -> int:
     """
 
-    1 优势
-    2 劣势
-    :param advantage: 是否有优势
+    :param advantage: 是否有优势 1 优势 2 劣势
     :return:
     """
     point = roll(1, 20)
-    if advantage == 0:
-        return point
-    elif advantage == 1:
+    if advantage == 1:
         new_point = roll(1, 20)
         if new_point > point:
-            return new_point
-        else:
-            return point
+            point = new_point
     elif advantage == 2:
         new_point = roll(1, 20)
-        if new_point > point:
-            return point
-        else:
-            return new_point
+        if new_point < point:
+            point = new_point
+    return point
+
